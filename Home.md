@@ -1,4 +1,4 @@
-# RS(19,17) SSEC Decoder for HBM3
+# RS-SSEC HBM3 Decoder Wiki
 
 Fault-tolerant Reed–Solomon single-symbol error-correcting (SSEC) decoder over GF(2¹⁶) for
 HBM3 memory, extending the inverse-free decoder of Kwon et al. (IEEE TVLSI 2026).
