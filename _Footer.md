@@ -1,0 +1,1 @@
+MIT License · Maintainers: Riya Das, Sayantan Mandal · [Repository](https://github.com/SayantanMandal2000/rs-ssec-hbm3-decoder) · Questions → open an Issue
